@@ -59,7 +59,8 @@ football-performance-analytics/
 │   └── fig5_kmeans_and_ablation.png           # K-Means tactical archetypes (k=4) & CV ablation chart
 └── docs/
     ├── Data_Analytics_Assignment_CSE432A_ST _Final.pdf   # Finalized Assignment Report (Parts A & B)
-    └── Data_Analytics_Part_B_Finalised.pdf               # Finalized Part B Presentation Slides
+    ├── Data_Analytics_Part_B_Finalised.pdf               # Finalized Part B Presentation (PDF)
+    └── Data_Analytics_Part_B_Finalised.pptx              # Finalized Part B Presentation (PowerPoint)
 ```
 
 ---
