@@ -11,7 +11,7 @@
 
 Once GitHub Pages is enabled (`Settings → Pages → Branch: main / (root)`), the interactive scouting & model-audit dashboard is live at:
 
-> **Dashboard URL:** `https://<your-github-username>.github.io/football-performance-analytics/`  
+> **Dashboard URL:** `https://MuhammedZee.github.io/football-performance-analytics/`  
 > **Local Preview:** Open [`dashboard/index.html`](dashboard/index.html) directly in any browser (works offline—no server required).
 
 **Dashboard Highlights:**
@@ -91,7 +91,7 @@ football-performance-analytics/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-github-username>/football-performance-analytics.git
+git clone https://github.com/MuhammedZee/football-performance-analytics.git
 cd football-performance-analytics
 
 # 2. Install dependencies
