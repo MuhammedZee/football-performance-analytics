@@ -3,7 +3,7 @@
 **Course:** CSE431A — Data Analytics (B.Tech. Mechanical, Automotive & Robotics Engineering)  
 **Institution:** M. S. Ramaiah University of Applied Sciences (RUAS), Bengaluru  
 **Course Leader:** Mrs. Shaista Tarannum  
-**Team Members:** Mohammed Zeeshan K S (`23ETME005011`), Athul Krishna, Amogha B R, Harshith, Harry
+**Team Members:** Mohammed Zeeshan K S (`23ETME005011`), Athul Krishna (`23ETME005003`), Amogha B R (`23ETME005001`), Harshith M (`23ETME005007`), Harry (`23ETAE013004`)
 
 ---
 
