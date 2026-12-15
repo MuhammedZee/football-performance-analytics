@@ -7,19 +7,19 @@
 
 ---
 
-## Live Interactive Dashboard
+## Live Interactive Dashboard — PITCH//INTEL
 
-Once GitHub Pages is enabled (`Settings → Pages → Branch: main / (root)`), the interactive scouting & model-audit dashboard is live at:
+The interactive tactical scouting & model-audit studio is deployed live via GitHub Pages:
 
-> **Dashboard URL:** https://MuhammedZee.github.io/football-performance-analytics/  
-> **Local Preview:** Open [`dashboard/index.html`](dashboard/index.html) directly in any browser (works offline—no server required).
+> **Live Dashboard:** https://muhammedzee.github.io/football-performance-analytics/  
+> **Local Preview:** Open [`dashboard/index.html`](dashboard/index.html) directly in any browser (fully self-contained—works offline).
 
 **Dashboard Highlights:**
-- **Executive Overview:** Live KPI cards, 5-stage data cleaning funnel (`2,853 → 2,349`), positional profile comparison (`FW` vs. `MF` vs. `DF`), and standardized Ridge feature drivers.
-- **Scouting Explorer:** Interactive scatter plot of all **2,349 outfield players** with league, position, K-Means archetype, and minutes filters—switch between *Actual vs. Predicted*, *Residual Value Finder*, and *K-Means Tactical Map*, and click any player to open their **Scouting Dossier & Radar Chart**.
-- **Model Audit & Sensitivity Lab:** 5-Fold Cross-Validation stability, feature ablation (`Drop xG/xAG`), playing-time cutoff stress tests, and Ridge `α` regularization sweep (`0–100`).
-- **Live What-If Scouting Simulator:** Real-time Ridge Regression predictor with interactive sliders for per-90 stats, 30-match projections, and Top-5 league percentiles.
-- **Player Shortlists:** One-click presets (*Undervalued High-xG Targets*, *Clinical Overperformers*, *IQR Elite Outliers*, *Progressive Playmakers*) with sorting, search, and CSV export.
+- **01 · Executive Briefing:** Architectural telemetry strip (`0.871` CV R², `0.097` Test RMSE, `67.8%` xG+xAG weight), an **Interactive SVG Tactical Football Pitch** plotting all 4 K-Means++ archetypes in their pitch zones (click any zone to inspect centroids and jump straight to scouting), switchable Ridge Weights / Positional Profile studio, 5-stage data funnel (`2,853 → 2,349`), and clickable **Buy-Low / Clinical / U21 Gems** spotlight.
+- **02 · Scouting Lab & Head-to-Head Dossier:** Interactive 2,349-player scatter (`Actual vs. Pred`, `Value Residual`, `xG vs. PrgP`), **FBref-style positional percentile bars** (1–99th pct), and a **Head-to-Head Comparator** overlaying any second player directly onto the 6-axis Radar chart.
+- **03 · Model Audit & Stress Lab:** Ablation benchmark strip (Mean Baseline vs. OLS vs. Ridge `α = 15`), 5-Fold CV stability, Ridge `α` sweep (`0–100`), cohort sensitivity matrix, and Tukey IQR / 3σ outlier diagnostics.
+- **04 · What-If Scouting Engine + Live Nearest Twins:** Real-time Ridge Regression sliders with tactical presets, an **animated SVG semicircular telemetry gauge**, and live **Nearest Real-World Twins** (standardized Euclidean search across all 2,349 players).
+- **05 · Shortlists, `⌘K` Quick Scout & Theme Toggle:** Sortable table with inline residual divergence bars, strategy presets (*Buy-Low Gems*, *U21 Wonderkids*, *IQR Outliers*), CSV export, global **`⌘K` / `Ctrl+K` Command Palette**, and **Floodlight Obsidian / Matchday Broadsheet** light-dark themes.
 
 ---
 
@@ -58,9 +58,12 @@ football-performance-analytics/
 │   ├── fig4_residual_diagnostics.png          # Residual diagnostics (clinical vs. undervalued players)
 │   └── fig5_kmeans_and_ablation.png           # K-Means tactical archetypes (k=4) & CV ablation chart
 └── docs/
-    ├── Data_Analytics_Assignment_CSE432A_ST _Final.pdf   # Finalized Assignment Report (Parts A & B)
-    ├── Data_Analytics_Part_B_Finalised.pdf               # Finalized Part B Presentation (PDF)
-    └── Data_Analytics_Part_B_Finalised.pptx              # Finalized Part B Presentation (PowerPoint)
+    ├── README.md                                                 # Documentation index
+    ├── Data_Analytics_Book_Chapter_Football_Performance (1).pdf  # Academic Book Chapter (13-page IEEE PDF)
+    ├── Data_Analytics_Book_Chapter_Football_Performance.docx     # Academic Book Chapter (Word source)
+    ├── Data_Analytics_Assignment_CSE432A_ST _Final.pdf           # Finalized Assignment Report (Parts A & B)
+    ├── Data_Analytics_Part_B_Finalised.pdf                       # Finalized Part B Presentation (PDF)
+    └── Data_Analytics_Part_B_Finalised.pptx                      # Finalized Part B Presentation (PowerPoint)
 ```
 
 ---
