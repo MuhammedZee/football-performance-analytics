@@ -11,7 +11,7 @@
 
 Once GitHub Pages is enabled (`Settings → Pages → Branch: main / (root)`), the interactive scouting & model-audit dashboard is live at:
 
-> **Dashboard URL:** `https://MuhammedZee.github.io/football-performance-analytics/`  
+> **Dashboard URL:** https://MuhammedZee.github.io/football-performance-analytics/  
 > **Local Preview:** Open [`dashboard/index.html`](dashboard/index.html) directly in any browser (works offline—no server required).
 
 **Dashboard Highlights:**
