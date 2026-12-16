@@ -12,7 +12,7 @@
 The interactive tactical scouting & model-audit studio is deployed live via GitHub Pages:
 
 > **Live Dashboard:** https://muhammedzee.github.io/football-performance-analytics/     
-&
+&    
 https://gitdiagram.com/MuhammedZee/football-performance-analytics    
 > **Local Preview:** Open [`dashboard/index.html`](dashboard/index.html) directly in any browser (fully self-contained—works offline).
 
