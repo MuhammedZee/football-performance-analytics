@@ -118,3 +118,4 @@ open dashboard/index.html
 3. MDPI Machine Learning and Knowledge Extraction, *"Machine Learning Applied to Professional Football: A Systematic Review,"* vol. 7, no. 3, Art. 85, Aug. 2025. https://www.mdpi.com/2504-4990/7/3/85
 4. *"Interpretable Machine Learning for Football Performance Analysis,"* arXiv:2605.10796v1, May 2026. https://arxiv.org/html/2605.10796v1
 5. Python Software Foundation, *NumPy, Pandas, SciPy, and Matplotlib Documentation*, 2025. https://pandas.pydata.org/
+6. Mohammed Zeeshan K S. (2026). Beyond the Scoreboard: Predicting Repeatable Attacking Output and Tactical Player Archetypes in Europe's Top Five Football Leagues. Zenodo. https://doi.org/10.5281/zenodo.25318697 
