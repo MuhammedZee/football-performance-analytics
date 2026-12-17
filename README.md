@@ -60,12 +60,13 @@ football-performance-analytics/
 │   ├── fig4_residual_diagnostics.png          # Residual diagnostics (clinical vs. undervalued players)
 │   └── fig5_kmeans_and_ablation.png           # K-Means tactical archetypes (k=4) & CV ablation chart
 └── docs/
-    ├── README.md                                                 # Documentation index
-    ├── Data_Analytics_Book_Chapter_Football_Performance (1).pdf  # Academic Book Chapter (13-page IEEE PDF)
-    ├── Data_Analytics_Book_Chapter_Football_Performance.docx     # Academic Book Chapter (Word source)
-    ├── Data_Analytics_Assignment_CSE432A_ST _Final.pdf           # Finalized Assignment Report (Parts A & B)
-    ├── Data_Analytics_Part_B_Finalised.pdf                       # Finalized Part B Presentation (PDF)
-    └── Data_Analytics_Part_B_Finalised.pptx                      # Finalized Part B Presentation (PowerPoint)
+    ├── README.md                                                         # Documentation index
+    ├── 23ETME005011_BeyondtheScoreboard_ResearchPaper.pdf                # Academic Book Chapter (13-page IEEE PDF)  
+    ├── 23ETME005011_BeyondtheScoreboard_ResearchPaper.docx               # Academic Book Chapter (Word source)
+    ├── 23ETME005011_AnalysisOfFootballPlayerPerformance_Report.pdf       # Finalized Assignment Report (Parts A & B)
+    ├── 23ETME005011_AnalysisOfFootballPlayerPerformance_TeamReport.pdf   # Finalized Assignment Team Report (Parts A & B)
+    ├── 23ETME005011_AnalysisOfFootballPlayerPerformance_PPT.pdf          # Finalized Part B Presentation (PDF)
+    └── 23ETME005011_AnalysisOfFootballPlayerPerformance_PPT.pptx         # Finalized Part B Presentation (PowerPoint)
 ```
 
 ---
